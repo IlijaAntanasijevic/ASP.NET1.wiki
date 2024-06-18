@@ -23,13 +23,15 @@ Booking sistem gde je moguce napraviti rezervaciju apartmana, kao i sve CRUD ope
 * Dodavanje novih apartmana 
 * Brisanje apartmana (_nije uradjena provera da li apartman ima aktivne rezervacija, zaboravio sam 🤦‍♂️_ )
 * Izmena apartmana
+* Poseban usecase za izmenu slika
 
 
 
 ## Posebni administratori imaju mogucnost za: 
 
-*dohvatanje svih izvrsenih usecase-ova 
-*dohvatanje svih gresaka iz baze podataka
+* Dohvatanje svih izvrsenih usecase-ova 
+* Dohvatanje svih gresaka iz baze podataka
+* Dodavanje podataka u lookup tabele
 
 
 ### Za bazu podataka u tabeli **Bookings** je napravljen trigger koji se nalazi u root-u projekta.
