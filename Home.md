@@ -21,7 +21,7 @@ Booking sistem gde je moguce napraviti rezervaciju apartmana, kao i sve CRUD ope
 * Brisanje svog naloga
 * Izmena podataka naloga
 * Dodavanje novih apartmana 
-* Brisanje apartmana (_nije uradjena provera da li apartman ima aktivne rezervacija, zaboravio sam 🤦‍♂️_ )
+* Brisanje apartmana (_nije uradjena provera da li apartman ima aktivne rezervacije, zaboravio sam 🤦‍♂️_ )
 * Izmena apartmana
 * Poseban usecase za izmenu slika
 
