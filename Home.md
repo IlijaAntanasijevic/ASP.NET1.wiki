@@ -36,5 +36,11 @@ Booking sistem gde je moguce napraviti rezervaciju apartmana, kao i sve CRUD ope
 
 ### Za bazu podataka u tabeli **Bookings** je napravljen trigger koji se nalazi u root-u projekta.
 
+***
+
+
+
+
+
 
 
