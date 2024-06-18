@@ -5,16 +5,16 @@ Booking sistem gde je moguce napraviti rezervaciju apartmana, kao i sve CRUD ope
 ## Sistem omogucava neautorizovanim korisnicima:
 
 * Registraciju / Logovanje
-* Detalji o korisniku/vlasniku
+* Prikaz detalja o korisniku/vlasniku
 * Izlistavanje svih korisnika
 * Dohvatanje podataka iz svih lookup tabela
-* Dohvatanje i pretragu svih apartmana
-* Dohvatanje informacije o jednom apartmanu
+* Dohvatanje i pretraga svih apartmana
+* Dohvatanje informacija o jednom apartmanu
 
 ## Autorizovanim korisnicima omoguceno je:
 
 * Izvrsiti rezervaciju apartmana uz validaciju svih podatak kao i proveru dostuponosti apartmana
-* Izmena rezervacije sa proveravama da li je moguce izmeniti
+* Izmena rezervacije sa proverama da li je moguce izmeniti
 * Otkazivanje (brisanje) rezervacije 
 * Pregled svih rezervacija za trenutno ulogovanog korisnika
 * Pregled detaljnih informacija o rezervaciji
@@ -23,7 +23,7 @@ Booking sistem gde je moguce napraviti rezervaciju apartmana, kao i sve CRUD ope
 * Dodavanje novih apartmana 
 * Brisanje apartmana (_nije uradjena provera da li apartman ima aktivne rezervacije, zaboravio sam 🤦‍♂️_ )
 * Izmena apartmana
-* Poseban usecase za izmenu slika
+* Poseban usecase za izmenu slika apartmana
 
 
 
